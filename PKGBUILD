@@ -20,8 +20,9 @@ pkgdesc="WMDE-specific icon art (fork of cosmic-icons) - installs /usr/share/ico
 arch=('any')
 url="https://wmde.fun"
 # icon assets are CC-BY-SA-4.0 (Cosmic/Pop) and CC-BY-SA-3.0 (bundled Adwaita);
-# the install scripts are GPL-3.0 (see README/COPYING for per-source attribution)
-license=('CC-BY-SA-4.0' 'CC-BY-SA-3.0' 'GPL-3.0-or-later')
+# the install scripts are GPL-3.0; the logos of Bambu Studio and OrcaSlicer are AGPL-3.0 and
+# the one of Cura is LGPL-3.0 (see README/COPYING for per-source attribution)
+license=('CC-BY-SA-4.0' 'CC-BY-SA-3.0' 'GPL-3.0-or-later' 'AGPL-3.0-only' 'LGPL-3.0-only')
 depends=('hicolor-icon-theme')
 makedepends=('just' 'git')
 source=("$pkgname::git+https://github.com/Lin-WMDE/wmde-icons.git#branch=wmde")

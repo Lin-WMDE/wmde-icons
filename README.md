@@ -22,6 +22,14 @@ This project has mixed licencing. You are free to copy, redistribute and/or modi
 
 The icon assets (any and all source `.svg` files or rendered `.png` files) are licenced under Creative Commons Attribution-ShareAlike: the Cosmic and Pop artwork under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/), and the Adwaita artwork under [CC-BY-SA-3.0](https://creativecommons.org/licenses/by-sa/3.0/) or LGPL-3.0.
 
+Three application logos keep the licence of the program they come from and are not covered by the Creative Commons terms. They are here so that a component that is not installed yet has an icon; the names and logos remain trademarks of their owners.
+
+| File in `theme/scalable/apps/` | Source | Licence | Changed |
+|---|---|---|---|
+| `BambuStudio.svg` | `resources/images/BambuStudio.svg` of [Bambu Studio](https://github.com/bambulab/BambuStudio) by Bambu Lab | [AGPL-3.0](LICENSES/AGPL-3.0-only.txt) | `viewBox` widened for a margin |
+| `OrcaSlicer.svg` | `resources/images/OrcaSlicer.svg` of [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer), logo by Justin Levine | [AGPL-3.0](LICENSES/AGPL-3.0-only.txt) | `viewBox` widened for a margin |
+| `cura.svg` | `packaging/icons/cura-icon.svg` of [UltiMaker Cura](https://github.com/Ultimaker/Cura) by UltiMaker | [LGPL-3.0](LICENSES/LGPL-3.0-only.txt), which builds on the [GPL-3.0](LICENSES/GPL-3.0-only.txt) | no |
+
 Included scripts are free software licenced under the terms of the [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.txt).
 
 When reusing this work please include proper attribution for each bundled source:
